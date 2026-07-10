@@ -107,4 +107,17 @@ Q8]  How satisfied customers are based on ratings ?
 * Add more time-based analysis (YoY, MoM)
 * Include profit and margin analysis
 
+---
+
+## 👩‍💻 Author & Contact
+
+**Aditi Latane**  
+*Aspiring Data Analyst*
+
+Email: aditiplatane@gmail.com
+
+[LinkedIn](https://www.linkedin.com/in/aditilataneofficial/)
+
+[Portfolio](https://aditi-latane-data-analyst-portfolio.vercel.app/)
+
 
